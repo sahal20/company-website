@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaCore Cloud Solutions | Company Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">NovaCore<span>Cloud</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact" class="nav-btn">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="hero-tag">Automated Delivery &bull; Cloud Infrastructure</p>
+      <h1>Build Faster, Deploy Smarter with Automated CI/CD</h1>
+      <p class="hero-text">
+        We help modern engineering teams ship reliable software with zero-downtime
+        pipelines, containerized workloads, and resilient cloud architecture.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div>
+        <h2 class="section-title left">About Us</h2>
+        <p class="section-subtitle left">Engineering reliability from commit to production.</p>
+        <p>
+          NovaCore Cloud Solutions is a technology consultancy focused on cloud
+          infrastructure, DevOps automation, and modern web delivery. Our team
+          designs clean, scalable pipelines that remove manual bottlenecks so
+          developers can focus on building great products.
+        </p>
+        <p>
+          From continuous integration on dedicated build agents to containerized
+          deployments on isolated production hosts, we follow security-first
+          engineering standards across every stage of the software lifecycle.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <h3>99.9%</h3>
+          <p>Pipeline Reliability</p>
+        </div>
+        <div class="stat-card">
+          <h3>3x</h3>
+          <p>Faster Release Cycles</p>
+        </div>
+        <div class="stat-card">
+          <h3>24/7</h3>
+          <p>Infrastructure Visibility</p>
+        </div>
+        <div class="stat-card">
+          <h3>50+</h3>
+          <p>Cloud Deployments</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">Practical cloud and automation solutions tailored for growing teams.</p>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <h3>CI/CD Automation</h3>
+          <p>
+            End-to-end Jenkins pipelines with isolated build and deployment agents,
+            automated Docker builds, and credential-safe registry pushes.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon">02</div>
+          <h3>Containerization</h3>
+          <p>
+            Lightweight, reproducible Docker images built on minimal Alpine bases to
+            ensure consistent behavior from developer laptops to production servers.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon">03</div>
+          <h3>Cloud Infrastructure</h3>
+          <p>
+            Secure AWS EC2 environments configured with least-privilege security
+            groups, clean port mappings, and automated deployment verification.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section id="why-us" class="section">
+    <div class="container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <p class="section-subtitle">Built on separation of concerns, security, and simplicity.</p>
+      <div class="features-grid">
+        <div class="feature-item">
+          <h3>Isolated Build &amp; Deploy</h3>
+          <p>
+            Jenkins controllers never build images, and build servers never host
+            live traffic. Every server performs one focused job.
+          </p>
+        </div>
+        <div class="feature-item">
+          <h3>Zero Hardcoded Secrets</h3>
+          <p>
+            All Docker Hub tokens and sensitive keys are stored securely inside
+            Jenkins Credentials and masked automatically in logs.
+          </p>
+        </div>
+        <div class="feature-item">
+          <h3>Fast &amp; Responsive Design</h3>
+          <p>
+            Clean, lightweight HTML5 and CSS3 architecture with no heavy frameworks
+            or external dependencies—optimized for every screen size.
+          </p>
+        </div>
+        <div class="feature-item">
+          <h3>Automated Verification</h3>
+          <p>
+            Every deployment checks container health and verifies HTTP responses
+            with <code>curl</code> immediately after launch.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-box">
+      <div>
+        <h2 class="section-title left">Contact Us</h2>
+        <p class="section-subtitle left">Ready to streamline your release pipeline? Reach out to our team.</p>
+      </div>
+      <div class="contact-details">
+        <div class="contact-item">
+          <strong>Email:</strong>
+          <span>hello@novacorecloud.example</span>
+        </div>
+        <div class="contact-item">
+          <strong>Phone:</strong>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="contact-item">
+          <strong>Location:</strong>
+          <span>Kozhikode, Kerala, India</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 NovaCore Cloud Solutions. Deployed automatically via Jenkins CI/CD.</p>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
